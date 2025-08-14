@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter Program</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 10%;
+        background-color: rgb(172, 169, 169);
+    }
+    #countLabel{
+        display: block;
+        text-align: center;
+        font-size: 10em;
+        font-family: helvetica;
+    }
+    #buttonCounter{
+        text-align: center;
+    }
+    .buttons{
+        flex-wrap: wrap;
+        padding: 8px 16px;
+        font-size: 1.5em;
+        background-color: rgb(240, 107, 129);
+        color: black;
+        border-radius: 25px;
+        cursor: pointer;
+        border: none;
+        transition: background-color 0.25s;
+
+    }
+    .buttons:hover{
+        background-color: rgb(247, 5, 17);
+    }
+    .container{
+        flex-wrap: wrap;
+        width: 450px;
+        height: 350px;
+        background-color: greenyellow;
+        border-radius: 10px;
+        box-shadow: 10px 15px 10px 5px rgb(8, 8, 8);
+    }
+</style>
+<body>
+    <div class="container">
+        <label id="countLabel" for="">0</label>
+    <br>
+    <div id="buttonCounter">
+    <button id="decreaseBtn" class="buttons">Decrease</button>
+    <button id="resetBtn" class="buttons">Reset</button>
+    <button id="increaseBtn" class="buttons">Increase</button>
+</div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
